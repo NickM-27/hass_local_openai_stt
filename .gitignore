@@ -1,6 +1,6 @@
 .venv/*
 */.DS_Store
 .DS_Store
-*/__pycache__/
+__pycache__/
 scripts/samples/
 scripts/.fireredvad_models/
