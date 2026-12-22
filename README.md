@@ -43,7 +43,7 @@ Have [HACS](https://hacs.xyz/) installed; this will allow you to update easily.
 </details>
 
 > [!NOTE]
-> Requires a Home Assistant version that includes [#167246](https://github.com/home-assistant/core/pull/167246) (2026.5 or newer). The integration depends on `pysilero-vad`, which only ships wheels for manylinux x86_64/aarch64, macOS arm64, and Windows. Home Assistant OS (Alpine/musl) is not currently supported.
+> Requires a Home Assistant version that includes [#167246](https://github.com/home-assistant/core/pull/167246) (2026.5 or newer). The integration depends on `pysilero-vad`, which ships wheels for Linux x86_64/aarch64 (glibc and musl, so Home Assistant OS works), macOS arm64, and Windows.
 
 ## Integration Configuration
 

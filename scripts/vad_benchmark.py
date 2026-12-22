@@ -20,7 +20,7 @@ what swapping the library would actually do. Only the per-frame probabilities
 Backends auto-skip if their package/weights aren't installed, so you can run
 with whatever subset you have. Install everything with::
 
-    .venv/bin/pip install numpy "pysilero-vad==3.0.1" onnxruntime ten-vad \\
+    .venv/bin/pip install numpy "pysilero-vad==3.4.1" onnxruntime ten-vad \\
         silero-vad torch huggingface_hub
     # FireRedVAD weights:
     .venv/bin/python -c "from huggingface_hub import snapshot_download as d; \\
@@ -214,7 +214,7 @@ def make_pysilero() -> Adapter | None:
         probs, infer = _stream(samples, frame, step,
                                withhold=chime_guard_frames(samples, frame) if CHIME_GUARD else 0,
                                reset_fn=vad.reset)
-        return FrameProbs("pysilero-vad 3.0.1 (silero v6.2 ggml)", frame / SAMPLE_RATE,
+        return FrameProbs("pysilero-vad 3.4.1 (silero v6.2 ggml)", frame / SAMPLE_RATE,
                           probs, infer, len(samples) / SAMPLE_RATE)
 
     return run
